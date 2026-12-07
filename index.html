@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BEAST Ear Hooks</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&family=Cairo:wght@400;600;800;900&display=swap">
+<meta name="description" content="BEAST Ear Hooks : tes AirPods ne tombent plus. 1000 DA, 5 points de vente à Oran, commande sur WhatsApp.">
+<meta property="og:title" content="BEAST Ear Hooks">
+<meta property="og:description" content="Tes AirPods ne tombent plus. 1000 DA · Oran · Commande sur WhatsApp.">
+<meta property="og:image" content="product-photo.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>html, body { margin: 0; } img { max-width: 100%; } [hidden] { display: none !important; }</style>
+</head>
+<body>
+<style>
+/* Layout: one narrow column, black-and-gold like the pack sticker; the gold-ruled order card is the only boxed element. FR / AR with RTL. */
+:root {
+  --ink: #0E0E0E;
+  --ink-2: #171614;
+  --line: #2E2B25;
+  --gold: #D4A537;
+  --gold-soft: #E9C76B;
+  --text: #F4F1EA;
+  --muted: #A8A296;
+  --clear: #D9E6EE;
+  --wa: #25D366;
+  --danger: #FF8A7A;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: dark;
+}
+html[lang="ar"] { --font: "Cairo", "Inter", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+body { background: var(--ink); color: var(--text); font-family: var(--font); font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--ink); }
+.wrap { max-width: 1040px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+
+header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: color-mix(in srgb, var(--ink) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 12px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.brand svg { width: 34px; height: 34px; }
+.brand b { font-family: "Inter", sans-serif; font-weight: 900; font-size: 20px; }
+.brand span { display: block; font-family: "Inter", sans-serif; font-size: 10px; font-weight: 800; letter-spacing: 0.32em; color: var(--gold); margin-top: -3px; }
+.head-right { display: flex; align-items: center; gap: 10px; }
+.lang { display: flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.lang button { background: transparent; color: var(--muted); border: 0; padding: 8px 12px; font: 700 13px var(--font); cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--gold); color: var(--ink); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font: 800 15px/1.1 var(--font); text-decoration: none; border-radius: 999px; padding: 14px 22px; border: 0; cursor: pointer; transition: transform .15s ease, background .15s ease; }
+.btn:hover { transform: translateY(-1px); }
+.btn-gold { background: var(--gold); color: var(--ink); }
+.btn-gold:hover { background: var(--gold-soft); }
+.btn-small { padding: 10px 14px; font-size: 13px; }
+.btn-wa { background: var(--wa); color: #06140B; width: 100%; padding: 18px 22px; font-size: 16px; }
+.btn-wa svg { width: 22px; height: 22px; flex: none; }
+
+.hero .wrap { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 32px; align-items: center; padding-block: 56px 40px; }
+.hero > .wrap > div { min-width: 0; }
+.eyebrow { font-size: 12px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
+html[lang="ar"] .eyebrow { letter-spacing: 0; font-size: 14px; }
+h1 { font-size: clamp(38px, 7vw, 72px); line-height: 1.02; font-weight: 900; letter-spacing: -0.02em; margin: 14px 0 18px; text-wrap: balance; }
+html[lang="ar"] h1 { letter-spacing: 0; line-height: 1.25; }
+h1 em { font-style: normal; color: var(--gold); }
+.lede { color: var(--muted); font-size: 18px; max-width: 36ch; margin: 0 0 26px; }
+.price-row { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+.price { display: flex; align-items: baseline; gap: 8px; }
+.price strong { font-size: 40px; font-weight: 900; font-variant-numeric: tabular-nums; }
+.price small { color: var(--muted); font-size: 14px; }
+.visual { aspect-ratio: 1 / 1; max-width: 100%; }
+.visual svg { width: 100%; height: 100%; display: block; }
+.reel-wrap { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; }
+.reel-text { min-width: 0; }
+.reel-text p { color: var(--muted); max-width: 40ch; margin: 0; }
+.reel { width: 320px; max-width: 100%; aspect-ratio: 9 / 16; border-radius: 18px; border: 1px solid var(--gold); background: var(--ink-2); display: block; object-fit: cover; }
+.pack { position: relative; display: grid; place-items: center; min-width: 0; padding-block: 8px; }
+.pack::before { content: ""; position: absolute; inset: 8% 0; background: radial-gradient(closest-side, color-mix(in srgb, var(--gold) 26%, transparent), transparent); }
+.pack img { position: relative; width: 100%; max-width: 340px; height: auto; border-radius: 20px; border: 1px solid color-mix(in srgb, var(--gold) 35%, transparent); box-shadow: 0 24px 48px rgba(0, 0, 0, 0.55); }
+
+section { padding-block: 40px; }
+h2 { font-size: clamp(26px, 4vw, 36px); font-weight: 900; line-height: 1.15; margin: 0 0 24px; text-wrap: balance; }
+.facts { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.fact { padding-block: 22px; padding-inline: 0 20px; min-width: 0; }
+.fact + .fact { padding-inline-start: 20px; border-inline-start: 1px solid var(--line); }
+.fact .k { font-size: 12px; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+html[lang="ar"] .fact .k { letter-spacing: 0; font-size: 14px; }
+.fact .v { font-size: 22px; font-weight: 800; margin: 6px 0 4px; }
+.fact p { margin: 0; color: var(--muted); font-size: 15px; }
+
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; list-style: none; padding: 0; margin: 0; counter-reset: s; }
+.steps li { counter-increment: s; min-width: 0; }
+.steps li::before { content: counter(s); display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid var(--gold); color: var(--gold); font-weight: 800; margin-bottom: 12px; }
+.steps h3 { margin: 0 0 4px; font-size: 18px; font-weight: 800; }
+.steps p { margin: 0; color: var(--muted); font-size: 15px; }
+
+.order-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 40px; align-items: start; }
+.order-grid > div { min-width: 0; }
+.order-intro p { color: var(--muted); max-width: 42ch; }
+.card { background: var(--ink-2); border: 1px solid var(--gold); border-radius: 18px; padding: 24px; display: grid; gap: 18px; }
+.field { display: grid; gap: 8px; }
+.lbl { font-size: 13px; font-weight: 700; color: var(--text); }
+.opt { color: var(--muted); font-weight: 500; }
+input, textarea { width: 100%; font: 500 16px/1.4 var(--font); color: var(--text); background: var(--ink); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+input:focus, textarea:focus { outline: 2px solid var(--gold); outline-offset: 0; border-color: transparent; }
+textarea { resize: vertical; min-height: 70px; }
+.err { color: var(--danger); font-size: 13px; }
+.invalid { border-color: var(--danger) !important; }
+.qty { display: flex; align-items: center; border: 1px solid var(--line); border-radius: 10px; width: max-content; overflow: hidden; direction: ltr; }
+.qty button { width: 46px; height: 46px; background: var(--ink); color: var(--text); border: 0; font-size: 22px; cursor: pointer; }
+.qty button:hover:not(:disabled) { color: var(--gold); }
+.qty button:disabled { opacity: .35; cursor: default; }
+.qty output { min-width: 52px; text-align: center; font-weight: 800; font-size: 18px; font-variant-numeric: tabular-nums; }
+.points { display: grid; gap: 8px; border-radius: 12px; }
+.point { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; cursor: pointer; }
+.point input { position: absolute; opacity: 0; pointer-events: none; }
+.point .dot { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--muted); flex: none; display: grid; place-items: center; }
+.point .name { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.point b { display: block; font-size: 15px; }
+.point small { color: var(--muted); font-size: 13px; }
+.point:has(input:checked) { border-color: var(--gold); background: color-mix(in srgb, var(--gold) 8%, transparent); }
+.point:has(input:checked) .dot { border-color: var(--gold); }
+.point:has(input:checked) .dot::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+.point:has(input:focus-visible) { outline: 2px solid var(--gold); outline-offset: 2px; }
+.maps { font-size: 12px; font-weight: 700; color: var(--gold); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; white-space: nowrap; flex: none; }
+.maps:hover { border-color: var(--gold); }
+.near { display: inline-flex; align-items: center; gap: 8px; width: 100%; justify-content: center; background: transparent; color: var(--gold); border: 1px dashed var(--gold); border-radius: 12px; padding: 11px 14px; font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; margin-bottom: 10px; }
+.near svg { width: 18px; height: 18px; flex: none; }
+.near-msg { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+.km { color: var(--gold); font-weight: 700; }
+.seg { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.seg-opt { position: relative; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; cursor: pointer; min-width: 0; }
+.seg-opt input { position: absolute; opacity: 0; pointer-events: none; }
+.seg-opt b { display: block; font-size: 15px; }
+.seg-opt small { color: var(--muted); font-size: 13px; }
+.seg-opt:has(input:checked) { border-color: var(--gold); background: color-mix(in srgb, var(--gold) 8%, transparent); }
+.seg-opt:has(input:checked) b { color: var(--gold); }
+.seg-opt:has(input:focus-visible) { outline: 2px solid var(--gold); outline-offset: 2px; }
+.breakdown { font-size: 13px; color: var(--muted); margin-top: -12px; text-align: end; }
+.total { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--line); padding-top: 16px; gap: 12px; }
+.total span { color: var(--muted); font-size: 14px; }
+.total strong { font-size: 28px; font-weight: 900; font-variant-numeric: tabular-nums; }
+.cash { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--muted); margin-top: -8px; }
+.cash svg { width: 18px; height: 18px; color: var(--gold); flex: none; }
+.note { font-size: 13px; color: var(--muted); margin: 0; }
+.number { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 14px; color: var(--muted); }
+.number code { font: 700 15px "Inter", sans-serif; color: var(--text); user-select: all; direction: ltr; unicode-bidi: embed; }
+.copy { background: transparent; border: 1px solid var(--line); color: var(--text); border-radius: 999px; padding: 6px 12px; font: 600 12px var(--font); cursor: pointer; }
+
+.faq { border-top: 1px solid var(--line); }
+.faq details { border-bottom: 1px solid var(--line); padding-block: 16px; }
+.faq summary { cursor: pointer; font-weight: 700; font-size: 17px; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--gold); font-weight: 800; }
+.faq details[open] summary::after { content: "–"; }
+.faq p { color: var(--muted); margin: 10px 0 0; max-width: 62ch; }
+
+footer { border-top: 1px solid var(--line); margin-top: 32px; }
+footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; color: var(--muted); font-size: 12px; }
+
+@media (max-width: 820px) {
+  .hero .wrap, .order-grid { grid-template-columns: 1fr; }
+  .hero .wrap { padding-block: 28px 16px; }
+  .visual { max-width: 340px; margin: 0 auto; width: 100%; grid-row: 1; }
+  .pack { grid-row: 1; }
+  .reel-wrap { grid-template-columns: 1fr; gap: 20px; }
+  .reel { width: 100%; max-width: 280px; margin: 0 auto; }
+  .pack img { max-width: 260px; }
+  .facts { grid-template-columns: 1fr; }
+  .fact, .fact + .fact { padding: 18px 0; border-inline-start: 0; }
+  .fact + .fact { border-top: 1px solid var(--line); }
+  .steps { grid-template-columns: 1fr; gap: 20px; }
+}
+@media (max-width: 420px) { header .btn-small { display: none; } }
+</style>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="BEAST Ear Hooks">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.00,1.00 58.00,3.00 66.00,7.50 73.00,14.00 77.00,22.00 79.50,30.00 84.00,32.50 88.50,37.00 89.00,45.00 85.50,50.00 87.50,58.00 89.00,68.00 86.00,78.00 78.00,88.00 65.00,94.50 50.00,97.00 35.00,94.50 22.00,88.00 14.00,78.00 11.00,68.00 12.50,58.00 14.50,50.00 11.00,45.00 11.50,37.00 16.00,32.50 20.50,30.00 23.00,22.00 27.00,14.00 34.00,7.50 42.00,3.00" fill="var(--gold)"/><polygon points="50.00,43.50 55.00,39.50 65.50,38.00 75.00,39.50 80.50,44.00 79.50,52.00 82.50,62.00 81.00,74.00 74.00,85.00 62.50,91.00 50.00,93.00 37.50,91.00 26.00,85.00 19.00,74.00 17.50,62.00 20.50,52.00 19.50,44.00 25.00,39.50 34.50,38.00 45.00,39.50" fill="var(--ink)"/><polygon points="55.50,47.20 66.00,44.60 70.00,46.20 66.00,49.60 57.50,50.20" fill="var(--gold)"/><polygon points="44.50,47.20 34.00,44.60 30.00,46.20 34.00,49.60 42.50,50.20" fill="var(--gold)"/><polygon points="50.00,53.00 53.00,55.50 56.00,60.50 63.50,63.50 64.50,67.50 59.00,70.50 50.00,69.50 41.00,70.50 35.50,67.50 36.50,63.50 44.00,60.50 47.00,55.50" fill="var(--gold)"/><ellipse cx="57.2" cy="66.4" rx="2.9" ry="1.8" fill="var(--ink)" transform="rotate(-18 57.2 66.4)"/><ellipse cx="42.8" cy="66.4" rx="2.9" ry="1.8" fill="var(--ink)" transform="rotate(18 42.8 66.4)"/><polygon points="50.00,78.00 60.00,77.00 70.50,79.50 69.50,81.80 60.00,80.60 50.00,81.60 40.00,80.60 30.50,81.80 29.50,79.50 40.00,77.00" fill="var(--gold)"/></svg>
+      <div><b>BEAST</b><span>EAR HOOKS</span></div>
+    </a>
+    <div class="head-right">
+      <div class="lang" role="group" aria-label="Langue / اللغة / Language">
+        <button type="button" id="lang-fr" aria-pressed="true">FR</button>
+        <button type="button" id="lang-ar" aria-pressed="false">عربي</button>
+        <button type="button" id="lang-en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn-gold btn-small" href="#order" data-t="navOrder">Commander</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow" data-t="eyebrow">Boxe, calisthenics, course, salle…</div>
+        <h1 data-th="h1">Tes AirPods restent en place. <em>À chaque mouvement.</em></h1>
+        <p class="lede" data-t="lede">Clipse le crochet sur tes AirPods, passe-le derrière l'oreille. Ils ne tombent plus.</p>
+        <div class="price-row">
+          <div class="price"><strong data-price>1000 DA</strong><small data-t="per">1 paire · tous les AirPods</small></div>
+          <a class="btn btn-gold" href="#order" data-t="heroBtn">Commander sur WhatsApp</a>
+        </div>
+      </div>
+      <div class="pack"><img src="product-photo.webp" width="800" height="1000" alt="Sachet BEAST Ear Hooks tenu en main"></div>
+      <div class="visual" hidden>
+        <svg viewBox="0 0 100 100" role="img" aria-label="BEAST ear hooks">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="var(--gold)" stop-opacity="0.22"/>
+              <stop offset="100%" stop-color="var(--gold)" stop-opacity="0"/>
+            </radialGradient>
+            <g id="hk">
+              <path d="M0.11,9.38 L0.11,8.78 L0.16,8.20 L0.26,7.63 L0.41,7.08 L0.60,6.55 L0.84,6.03 L1.11,5.53 L1.42,5.05 L1.76,4.59 L2.13,4.16 L2.53,3.74 L2.95,3.35 L3.40,2.98 L3.86,2.64 L4.34,2.33 L4.84,2.04 L5.34,1.78 L5.86,1.54 L6.39,1.32 L6.92,1.13 L7.47,0.96 L8.02,0.80 L8.57,0.66 L9.13,0.53 L9.69,0.42 L10.26,0.32 L10.82,0.22 L11.39,0.14 L11.96,0.07 L12.52,0.01 L13.09,-0.03 L13.66,-0.06 L14.23,-0.08 L14.80,-0.08 L15.36,-0.07 L15.93,-0.04 L16.50,0.01 L17.06,0.08 L17.63,0.16 L18.19,0.27 L18.75,0.39 L19.30,0.53 L19.85,0.68 L20.40,0.86 L20.93,1.06 L21.46,1.27 L21.99,1.51 L22.50,1.76 L23.00,2.03 L23.50,2.32 L23.98,2.63 L24.45,2.96 L24.91,3.31 L25.35,3.67 L25.78,4.06 L26.19,4.45 L26.59,4.87 L26.96,5.30 L27.32,5.74 L27.66,6.21 L27.98,6.68 L28.28,7.17 L28.56,7.67 L28.82,8.18 L29.06,8.71 L29.27,9.24 L29.47,9.78 L29.64,10.32 L29.79,10.88 L29.93,11.44 L30.03,12.00 L30.12,12.56 L30.19,13.13 L30.23,13.70 L30.26,14.27 L30.26,14.84 L30.25,15.41 L30.22,15.98 L30.17,16.55 L30.11,17.12 L30.03,17.69 L29.94,18.25 L29.83,18.81 L29.71,19.37 L29.58,19.93 L29.44,20.48 L29.29,21.03 L29.13,21.57 L28.96,22.11 L28.78,22.65 L28.59,23.19 L28.40,23.72 L28.20,24.26 L27.99,24.79 L27.78,25.32 L27.57,25.84 L27.35,26.37 L27.12,26.89 L26.89,27.41 L26.66,27.93 L26.41,28.45 L26.17,28.96 L25.91,29.47 L25.65,29.97 L25.38,30.47 L25.10,30.97 L24.82,31.46 L24.52,31.94 L24.22,32.42 L23.91,32.90 L23.59,33.37 L23.26,33.83 L22.93,34.29 L22.59,34.75 L22.24,35.20 L21.88,35.64 L21.52,36.08 L21.15,36.51 L20.77,36.94 L20.39,37.37 L20.01,37.79 L19.62,38.20 L19.23,38.62 L18.83,39.02 L18.43,39.43 L18.02,39.83 L17.62,40.22 L17.20,40.61 L16.79,41.00 L16.37,41.38 L15.95,41.76 L15.52,42.14 L15.09,42.51 L14.66,42.88 L14.23,43.25 L13.79,43.61 L13.35,43.98 L12.91,44.33 L12.46,44.69 L12.02,45.04 L11.57,45.39 L11.11,45.73 L10.66,46.07 L10.20,46.41 L9.73,46.74 L9.27,47.06 L8.80,47.38 L8.32,47.69 L7.85,48.00 L7.37,48.30 L6.88,48.60 L6.39,48.89 L5.90,49.17 L5.40,49.44 L4.90,49.71 L4.39,49.96 L3.88,50.21 L3.36,50.45 L2.84,50.68 L2.84,50.68 L2.80,50.20 L2.81,49.73 L2.86,49.27 L2.95,48.81 L3.08,48.35 L3.24,47.91 L3.42,47.47 L3.63,47.04 L3.86,46.61 L4.10,46.19 L4.36,45.78 L4.63,45.38 L4.91,44.98 L5.19,44.60 L5.48,44.21 L5.77,43.84 L6.07,43.47 L6.37,43.10 L6.68,42.75 L6.99,42.39 L7.31,42.05 L7.63,41.70 L7.96,41.36 L8.29,41.03 L8.62,40.70 L8.96,40.37 L9.30,40.04 L9.65,39.72 L9.99,39.40 L10.35,39.08 L10.70,38.77 L11.05,38.45 L11.41,38.14 L11.77,37.83 L12.13,37.52 L12.49,37.21 L12.85,36.91 L13.22,36.60 L13.58,36.30 L13.95,35.99 L14.31,35.69 L14.67,35.38 L15.04,35.08 L15.40,34.77 L15.76,34.46 L16.12,34.15 L16.48,33.84 L16.83,33.53 L17.18,33.21 L17.53,32.89 L17.88,32.57 L18.22,32.24 L18.56,31.91 L18.89,31.58 L19.22,31.24 L19.54,30.90 L19.86,30.55 L20.18,30.19 L20.49,29.83 L20.79,29.47 L21.09,29.10 L21.38,28.73 L21.67,28.35 L21.96,27.97 L22.23,27.59 L22.51,27.20 L22.78,26.81 L23.04,26.42 L23.30,26.02 L23.55,25.61 L23.80,25.21 L24.04,24.80 L24.28,24.39 L24.50,23.97 L24.72,23.55 L24.93,23.12 L25.12,22.69 L25.31,22.26 L25.48,21.82 L25.65,21.37 L25.80,20.92 L25.93,20.46 L26.05,20.00 L26.16,19.54 L26.25,19.07 L26.33,18.60 L26.40,18.13 L26.45,17.65 L26.49,17.18 L26.51,16.70 L26.51,16.22 L26.50,15.75 L26.47,15.27 L26.43,14.79 L26.37,14.32 L26.29,13.85 L26.20,13.38 L26.09,12.91 L25.97,12.45 L25.83,12.00 L25.67,11.55 L25.49,11.10 L25.30,10.67 L25.09,10.24 L24.86,9.82 L24.62,9.40 L24.36,9.00 L24.08,8.61 L23.79,8.23 L23.48,7.86 L23.16,7.50 L22.82,7.16 L22.47,6.84 L22.11,6.53 L21.74,6.24 L21.35,5.96 L20.95,5.70 L20.54,5.47 L20.11,5.25 L19.68,5.05 L19.24,4.87 L18.80,4.71 L18.34,4.56 L17.88,4.43 L17.42,4.32 L16.95,4.22 L16.48,4.13 L16.00,4.06 L15.52,4.01 L15.05,3.96 L14.57,3.93 L14.09,3.91 L13.62,3.91 L13.14,3.91 L12.67,3.94 L12.19,3.97 L11.72,4.02 L11.25,4.09 L10.78,4.18 L10.32,4.27 L9.85,4.39 L9.39,4.52 L8.93,4.67 L8.48,4.84 L8.03,5.03 L7.59,5.24 L7.17,5.46 L6.75,5.71 L6.36,5.97 L5.98,6.26 L5.63,6.57 L5.30,6.91 L5.01,7.27 L4.74,7.65 L4.51,8.06 L4.31,8.49 L4.16,8.95 L4.04,9.43 L3.98,9.94Z" fill="var(--clear)" fill-opacity="0.16" stroke="var(--clear)" stroke-width="0.45" stroke-linejoin="round"/>
+              <rect x="0.1" y="9.4" width="3.8" height="11.6" rx="1.9" fill="var(--clear)" fill-opacity="0.28" stroke="var(--clear)" stroke-width="0.4"/>
+              <line x1="2" y1="21" x2="2" y2="30.6" stroke="var(--clear)" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round"/>
+              <path d="M0.9,38.2 A3.6,3.6 0 1 1 3.1,38.2" fill="none" stroke="var(--clear)" stroke-opacity="0.85" stroke-width="1.3" stroke-linecap="round"/>
+            </g>
+          </defs>
+          <circle cx="50" cy="50" r="48" fill="url(#glow)"/>
+          <circle cx="50" cy="50" r="40" fill="none" stroke="var(--gold)" stroke-width="0.35" stroke-opacity="0.6"/>
+          <g transform="translate(17 22) scale(1.05) rotate(-8 15 25)"><use href="#hk"/></g>
+          <g transform="translate(83 25) scale(-1.05 1.05) rotate(-8 15 25)"><use href="#hk"/></g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="reel-sec">
+    <div class="wrap reel-wrap">
+      <div class="reel-text">
+        <div class="eyebrow" data-t="videoEyebrow">En vidéo</div>
+        <h2 data-t="videoTitle">Testés en vrai</h2>
+      </div>
+      <video class="reel" poster="beast-reel-poster.jpg" muted autoplay loop playsinline controls preload="metadata">
+        <source src="beast-reel.mp4" type='video/mp4; codecs="hvc1"'>
+        <source src="beast-reel-fallback.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <section id="order">
+    <div class="wrap order-grid">
+      <div class="order-intro">
+        <div class="eyebrow" data-t="orderEyebrow">Commande</div>
+        <h2 data-t="orderTitle">Commander sur WhatsApp</h2>
+        <p data-t="orderText">Remplis, appuie, et ta commande part sur WhatsApp.</p>
+      </div>
+
+      <form class="card" id="orderForm" novalidate>
+        <div class="field">
+          <label class="lbl" for="name" data-t="nameLbl">Ton nom</label>
+          <input id="name" name="name" autocomplete="name" data-tp="namePh" placeholder="ex. Mohamed">
+          <div class="err" id="nameErr" data-t="nameErr" hidden>Entre ton nom pour qu'on sache qui commande.</div>
+        </div>
+
+        <div class="field">
+          <span class="lbl"><span data-t="qtyLbl">Sachets</span> <span class="opt" data-t="qtyOpt">(1 paire chacun)</span></span>
+          <div class="qty">
+            <button type="button" id="minus" aria-label="−">−</button>
+            <output id="qtyOut" aria-live="polite">1</output>
+            <button type="button" id="plus" aria-label="+">+</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="lbl" data-t="howLbl">Retrait ou livraison</span>
+          <div class="seg" role="radiogroup">
+            <label class="seg-opt" for="howPick"><input type="radio" name="how" id="howPick" value="pickup" checked><b data-t="howPick">Retrait</b><small data-t="free">Gratuit · 5 points à Oran</small></label>
+            <label class="seg-opt" for="howDel"><input type="radio" name="how" id="howDel" value="delivery"><b data-t="howDel">Livraison</b><small data-t="delSub">Oran ville · 400 DA</small></label>
+          </div>
+        </div>
+
+        <div class="field" id="addrField" hidden>
+          <label class="lbl" for="addr" data-t="addrLbl">Adresse de livraison (Oran ville)</label>
+          <input id="addr" name="addr" autocomplete="street-address" data-tp="addrPh" placeholder="Quartier, rue, point de repère…">
+          <div class="err" id="addrErr" data-t="addrErr" hidden>Entre ton adresse pour qu'on puisse te livrer.</div>
+        </div>
+
+        <div class="field">
+          <span class="lbl" id="pointsLbl" data-t="pointLbl">Point de vente le plus proche</span>
+          <button type="button" class="near" id="nearBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-t="nearBtn">Trouver le point le plus proche de moi</span></button>
+          <p class="near-msg" id="nearMsg" aria-live="polite" hidden></p>
+          <div class="points" id="points" role="radiogroup" aria-labelledby="pointsLbl">
+            <label class="point" for="p1">
+              <span class="name"><input type="radio" name="point" id="p1" value="0"><span class="dot"></span><span><b data-t="p1">Hai Sabah</b><small data-t="oran">Oran</small> <small class="km" id="km0"></small></span></span>
+              <a class="maps" href="https://maps.app.goo.gl/2PhFnTG8wtC7P76fA" target="_blank" rel="noopener" data-t="maps">Voir sur Maps</a>
+            </label>
+            <label class="point" for="p2">
+              <span class="name"><input type="radio" name="point" id="p2" value="1"><span class="dot"></span><span><b data-t="p2">St-Hubert</b><small data-t="oran">Oran</small> <small class="km" id="km1"></small></span></span>
+              <a class="maps" href="https://maps.app.goo.gl/Fq6Bx3DoqQJt2mzQ9" target="_blank" rel="noopener" data-t="maps">Voir sur Maps</a>
+            </label>
+            <label class="point" for="p3">
+              <span class="name"><input type="radio" name="point" id="p3" value="2"><span class="dot"></span><span><b data-t="p3">AADL Misserghin</b><small data-t="oran">Oran</small> <small class="km" id="km2"></small></span></span>
+              <a class="maps" href="https://maps.app.goo.gl/NqjT3q3VSMztWrti8" target="_blank" rel="noopener" data-t="maps">Voir sur Maps</a>
+            </label>
+            <label class="point" for="p4">
+              <span class="name"><input type="radio" name="point" id="p4" value="3"><span class="dot"></span><span><b data-t="p4">Belgaid</b><small data-t="oran">Oran</small> <small class="km" id="km3"></small></span></span>
+              <a class="maps" href="https://maps.app.goo.gl/GMiDFmx4rNwsHKNX8" target="_blank" rel="noopener" data-t="maps">Voir sur Maps</a>
+            </label>
+            <label class="point" for="p5">
+              <span class="name"><input type="radio" name="point" id="p5" value="4"><span class="dot"></span><span><b data-t="p5">Boulevard des Lions</b><small data-t="oran">Oran</small> <small class="km" id="km4"></small></span></span>
+              <a class="maps" href="https://maps.app.goo.gl/3xB5eV1AB3uz9sFq9" target="_blank" rel="noopener" data-t="maps">Voir sur Maps</a>
+            </label>
+          </div>
+          <div class="err" id="pointErr" data-t="pointErr" hidden>Choisis le point de vente le plus proche de chez toi.</div>
+        </div>
+
+        <div class="field" hidden>
+          <label class="lbl" for="notes"><span data-t="notesLbl">Remarques</span> <span class="opt" data-t="optional">(facultatif)</span></label>
+          <textarea id="notes" name="notes" data-tp="notesPh" placeholder="Ton modèle d'AirPods, le meilleur moment pour te joindre…"></textarea>
+        </div>
+
+        <div class="total"><span data-t="totalLbl">Total</span><strong id="total">1000 DA</strong></div>
+        <div class="breakdown" id="breakdown" hidden></div>
+        <div class="cash">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          <span id="cashTxt">Paiement en espèces au moment du retrait</span>
+        </div>
+
+        <a class="btn btn-wa" id="waBtn" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></svg>
+          <span data-t="waBtn">Envoyer la commande sur WhatsApp</span>
+        </a>
+        <p class="note" id="waNote" data-t="waNote" hidden>Si WhatsApp ne s'est pas ouvert, appuie à nouveau sur le bouton.</p>
+        
+      </form>
+    </div>
+  </section>
+
+  </main>
+
+<footer>
+  <div class="wrap">
+    <span data-t="foot1">© BEAST Ear Hooks · Oran</span>
+    <span data-t="foot2">AirPods est une marque d'Apple Inc. BEAST n'est pas affilié à Apple.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var NUMBER = "971582134128";            // international format, digits only
+  var PRICE = 1000, MIN = 1, MAX = 20;
+  var POINTS = {
+    fr: ["Hai Sabah, Oran", "St-Hubert, Oran", "AADL Misserghin, Oran", "Belgaid, Oran", "Boulevard des Lions, Oran"],
+    ar: ["حي الصباح، وهران", "سانت أوبير، وهران", "عدل مسرغين، وهران", "بلقايد، وهران", "بولفار الأسود، وهران"],
+    en: ["Hai Sabah, Oran", "St-Hubert, Oran", "AADL Misserghin, Oran", "Belgaid, Oran", "Boulevard des Lions, Oran"]
+  };
+  var T = {
+    fr: {
+      navOrder: "Commander", eyebrow: "Boxe, calisthenics, course, salle…",
+      h1: "Tes AirPods restent en place. <em>À chaque mouvement.</em>",
+      lede: "Clipse le crochet sur tes AirPods, passe-le derrière l'oreille. Ils ne tombent plus.",
+      per: "1 paire · tous les AirPods", heroBtn: "Commander sur WhatsApp",
+      f1k: "Dans le sachet", f1v: "1 paire", f1p: "2 crochets dans un sachet BEAST. Le clip tourne, donc chaque crochet va à gauche ou à droite.",
+      f2k: "Compatible", f2v: "Tous les AirPods", f2p: "AirPods et AirPods Pro, toutes les générations. L'anneau se clipse autour de la tige.",
+      f3k: "Matière", f3v: "TPU souple", f3p: "Transparent, souple et léger. Le clip tourne, donc chaque crochet va à gauche ou à droite.",
+      howTitle: "Comment les mettre",
+      s1h: "Clipser l'anneau", s1p: "Pousse le petit anneau sur la tige de l'AirPod jusqu'à ce qu'il tienne.",
+      s2h: "Mettre l'AirPod", s2p: "Place-le dans l'oreille comme d'habitude.",
+      s3h: "Passer derrière l'oreille", s3p: "Fais passer le crochet par-dessus l'oreille. Tourne le clip s'il est mal placé.",
+      orderEyebrow: "Commande", orderTitle: "Commander sur WhatsApp",
+      orderText: "Remplis tes infos, choisis le point de retrait le plus proche et appuie sur le bouton. WhatsApp s'ouvre avec ta commande déjà écrite. Envoie-la et on fixe l'heure du retrait avec toi.",
+      nameLbl: "Ton nom", namePh: "ex. Mohamed", nameErr: "Entre ton nom pour qu'on sache qui commande.",
+      qtyLbl: "Sachets", qtyOpt: "(1 paire chacun)",
+      pointLbl: "Point de vente le plus proche", pointErr: "Choisis le point de vente le plus proche de chez toi.",
+      p1: "Hai Sabah", p2: "St-Hubert", p3: "AADL Misserghin", p4: "Belgaid", p5: "Boulevard des Lions", oran: "Oran", maps: "Voir sur Maps",
+      notesLbl: "Remarques", optional: "(facultatif)", notesPh: "Ton modèle d'AirPods, le meilleur moment pour te joindre…",
+      totalLbl: "Total", cash: "Paiement en espèces au moment du retrait",
+      waBtn: "Envoyer la commande sur WhatsApp", waNote: "Si WhatsApp ne s'est pas ouvert, appuie à nouveau sur le bouton.",
+      copy: "Copier le numéro", copied: "Copié", selected: "Sélectionné, copie-le",
+      faqTitle: "Questions",
+      q1: "Ça va sur mes AirPods ?", a1: "Oui, ils vont sur tous les AirPods et AirPods Pro. L'anneau se clipse sur la tige de l'écouteur.",
+      q2: "Ça fait mal après une longue séance ?", a2: "Non. Ils sont souples et suivent la forme de l'oreille. Si un crochet serre, ouvre un peu la courbe avec les doigts.",
+      q3: "Comment je paie ?", a3: "En espèces, au moment du retrait, au point que tu as choisi.",
+      q4: "Je peux commander pour une équipe ou une salle ?", a4: "Oui. Choisis le nombre de sachets et ajoute une remarque. Pour une grosse quantité, écris-nous pour le prix.",
+      foot1: "© BEAST Ear Hooks · Oran", foot2: "AirPods est une marque d'Apple Inc. BEAST n'est pas affilié à Apple.",
+      cur: function (n) { return n.toLocaleString("fr-FR") + " DA"; },
+      msg: function (o) {
+        var l = ["Salam ! Je voudrais commander des BEAST Ear Hooks.", "",
+          "Sachets : " + o.qty + " (" + o.qty + (o.qty > 1 ? " paires)" : " paire)"),
+          "Total : " + o.total, "Nom : " + o.name, "Point de vente : " + o.point,
+          "Paiement : espèces au retrait"];
+        if (o.notes) l.push("Remarques : " + o.notes);
+        return l.join("\n");
+      }
+    },
+    en: {
+      navOrder: "Order", eyebrow: "Boxing, calisthenics, running, gym…",
+      h1: "Your AirPods stay in. <em>Every move.</em>",
+      lede: "Clip the hook on your AirPods, loop it over your ear. They won't fall out.",
+      per: "1 pair · all AirPods", heroBtn: "Order on WhatsApp",
+      f1k: "In the pouch", f1v: "1 pair", f1p: "2 hooks in a BEAST pouch. The clip turns, so each hook fits left or right.",
+      f2k: "Fits", f2v: "All AirPods", f2p: "AirPods and AirPods Pro, every generation. The ring clips around the stem.",
+      f3k: "Material", f3v: "Flexible TPU", f3p: "Clear, soft and light. The clip turns, so each hook fits left or right.",
+      howTitle: "How to put them on",
+      s1h: "Clip the ring", s1p: "Push the small ring onto the AirPod stem until it holds.",
+      s2h: "Put the AirPod in", s2p: "Place it in your ear as usual.",
+      s3h: "Loop over your ear", s3p: "Bring the hook over the top of your ear. Turn the clip if it sits wrong.",
+      orderEyebrow: "Order", orderTitle: "Order on WhatsApp",
+      orderText: "Fill in your details, choose the closest pickup point and tap the button. WhatsApp opens with your order written out. Send it and we'll agree a pickup time with you.",
+      nameLbl: "Your name", namePh: "e.g. Mohamed", nameErr: "Enter your name so we know who's ordering.",
+      qtyLbl: "Pouches", qtyOpt: "(1 pair each)",
+      pointLbl: "Closest point of sale", pointErr: "Choose the point of sale closest to you.",
+      p1: "Hai Sabah", p2: "St-Hubert", p3: "AADL Misserghin", p4: "Belgaid", p5: "Lions Boulevard", oran: "Oran", maps: "View on Maps",
+      notesLbl: "Notes", optional: "(optional)", notesPh: "Your AirPods model, best time to reach you…",
+      totalLbl: "Total", cash: "Pay in cash at pickup",
+      waBtn: "Send order on WhatsApp", waNote: "If WhatsApp didn't open, tap the button again.",
+      copy: "Copy number", copied: "Copied", selected: "Selected, copy it",
+      faqTitle: "Questions",
+      q1: "Will they fit my AirPods?", a1: "Yes, they fit all AirPods and AirPods Pro. The ring clips onto the earbud's stem.",
+      q2: "Do they hurt after a long session?", a2: "No. They're soft and follow the shape of your ear. If a hook feels tight, open the curve a little with your fingers.",
+      q3: "How do I pay?", a3: "In cash, at pickup, at the point you chose.",
+      q4: "Can I order for a team or a gym?", a4: "Yes. Choose the number of pouches and add a note. For large orders, message us for the price.",
+      foot1: "© BEAST Ear Hooks · Oran", foot2: "AirPods is a trademark of Apple Inc. BEAST is not affiliated with Apple.",
+      cur: function (n) { return n.toLocaleString("en-US") + " DA"; },
+      msg: function (o) {
+        var l = ["Hi! I'd like to order BEAST Ear Hooks.", "",
+          "Pouches: " + o.qty + " (" + o.qty + (o.qty > 1 ? " pairs)" : " pair)"),
+          "Total: " + o.total, "Name: " + o.name, "Point of sale: " + o.point,
+          "Payment: cash at pickup"];
+        if (o.notes) l.push("Notes: " + o.notes);
+        return l.join("\n");
+      }
+    },
+    ar: {
+      navOrder: "اطلب", eyebrow: "الملاكمة، الكاليستنكس، الجري، القاعة…",
+      h1: "سماعاتك تبقى في أذنك. <em>في كل حركة.</em>",
+      lede: "ثبّت الخطاف على سماعاتك ومرّره خلف أذنك. لن تسقط بعد اليوم.",
+      per: "زوج واحد · كل سماعات AirPods", heroBtn: "اطلب عبر واتساب",
+      f1k: "في الكيس", f1v: "زوج واحد", f1p: "خطافان في كيس BEAST. المشبك يدور، فكل خطاف يناسب اليمين أو اليسار.",
+      f2k: "متوافقة مع", f2v: "جميع سماعات AirPods", f2p: "AirPods وAirPods Pro بكل أجيالها. الحلقة تُثبَّت حول ساق السماعة.",
+      f3k: "المادة", f3v: "TPU مرن", f3p: "شفاف ومرن وخفيف. المشبك يدور، فكل خطاف يناسب اليمين أو اليسار.",
+      howTitle: "طريقة التركيب",
+      s1h: "ثبّت الحلقة", s1p: "اضغط الحلقة الصغيرة على ساق السماعة حتى تثبت.",
+      s2h: "ضع السماعة", s2p: "ضعها في أذنك كالعادة.",
+      s3h: "مرّرها خلف الأذن", s3p: "مرّر الخطاف فوق أذنك. أدر المشبك إذا لم يستقر جيدًا.",
+      orderEyebrow: "الطلب", orderTitle: "اطلب عبر واتساب",
+      orderText: "املأ معلوماتك، اختر أقرب نقطة استلام واضغط على الزر. يفتح واتساب ورسالة طلبك جاهزة. أرسلها ونتفق معك على وقت الاستلام.",
+      nameLbl: "اسمك", namePh: "مثال: محمد", nameErr: "أدخل اسمك لنعرف من صاحب الطلب.",
+      qtyLbl: "عدد الأكياس", qtyOpt: "(زوج في كل كيس)",
+      pointLbl: "أقرب نقطة بيع", pointErr: "اختر أقرب نقطة بيع إليك.",
+      p1: "حي الصباح", p2: "سانت أوبير", p3: "عدل مسرغين", p4: "بلقايد", p5: "بولفار الأسود", oran: "وهران", maps: "على الخريطة",
+      notesLbl: "ملاحظات", optional: "(اختياري)", notesPh: "نوع سماعاتك، الوقت المناسب للتواصل معك…",
+      totalLbl: "المجموع", cash: "الدفع نقدًا عند الاستلام",
+      waBtn: "أرسل الطلب عبر واتساب", waNote: "إذا لم يُفتح واتساب، اضغط على الزر مرة أخرى.",
+      copy: "نسخ الرقم", copied: "تم النسخ", selected: "تم التحديد، انسخه",
+      faqTitle: "أسئلة",
+      q1: "هل تناسب سماعاتي؟", a1: "نعم، تناسب جميع سماعات AirPods وAirPods Pro. الحلقة تُثبَّت على ساق السماعة.",
+      q2: "هل تؤلم بعد حصة طويلة؟", a2: "لا. الخطافات لينة وتتبع شكل الأذن. إذا شعرت بضيق، افتح الانحناء قليلًا بأصابعك.",
+      q3: "كيف أدفع؟", a3: "نقدًا عند الاستلام، في النقطة التي اخترتها.",
+      q4: "هل يمكن الطلب لفريق أو قاعة رياضة؟", a4: "نعم. اختر عدد الأكياس وأضف ملاحظة. للكميات الكبيرة، راسلنا لنتفق على السعر.",
+      foot1: "© BEAST Ear Hooks · وهران", foot2: "AirPods علامة تجارية لشركة Apple Inc. ‏BEAST غير تابعة لـ Apple.",
+      cur: function (n) { return n + " دج"; },
+      msg: function (o) {
+        var l = ["السلام عليكم! أريد طلب BEAST Ear Hooks.", "",
+          "عدد الأكياس: " + o.qty, "المجموع: " + o.total, "الاسم: " + o.name,
+          "نقطة البيع: " + o.point, "الدفع: نقدًا عند الاستلام"];
+        if (o.notes) l.push("ملاحظات: " + o.notes);
+        return l.join("\n");
+      }
+    }
+  };
+
+  var FEE = 400;
+  var X = {
+    fr: {
+      howLbl: "Retrait ou livraison", howPick: "Retrait", free: "Gratuit · 5 points à Oran", howDel: "Livraison", delSub: "Oran ville · 400 DA",
+      addrLbl: "Adresse de livraison (Oran ville)", addrPh: "Quartier, rue, point de repère…", addrErr: "Entre ton adresse pour qu'on puisse te livrer.",
+      cash: "Paiement en espèces au moment du retrait", cashDel: "Paiement en espèces à la livraison", feeLbl: "livraison",
+      orderText: "Remplis, appuie, et ta commande part sur WhatsApp.",
+      a3: "En espèces : au retrait, ou au livreur si tu choisis la livraison.",
+      msg: function (o) {
+        var l = ["Salam ! Je voudrais commander des BEAST Ear Hooks.", "",
+          "Sachets : " + o.qty + " (" + o.qty + (o.qty > 1 ? " paires)" : " paire)"),
+          "Total : " + o.total + (o.del ? " (dont livraison " + o.fee + ")" : ""), "Nom : " + o.name,
+          o.del ? "Livraison : Oran ville, " + o.addr : "Point de vente : " + o.point,
+          "Paiement : " + (o.del ? "espèces à la livraison" : "espèces au retrait")];
+        if (o.notes) l.push("Remarques : " + o.notes);
+        return l.join("\n");
+      }
+    },
+    en: {
+      howLbl: "Pickup or delivery", howPick: "Pickup", free: "Free · 5 points in Oran", howDel: "Delivery", delSub: "Oran city · 400 DA",
+      addrLbl: "Delivery address (Oran city)", addrPh: "Neighbourhood, street, landmark…", addrErr: "Enter your address so we can deliver.",
+      cash: "Pay in cash at pickup", cashDel: "Pay in cash on delivery", feeLbl: "delivery",
+      orderText: "Fill it in, tap, and your order goes to WhatsApp.",
+      a3: "In cash: at pickup, or to the courier if you choose delivery.",
+      msg: function (o) {
+        var l = ["Hi! I'd like to order BEAST Ear Hooks.", "",
+          "Pouches: " + o.qty + " (" + o.qty + (o.qty > 1 ? " pairs)" : " pair)"),
+          "Total: " + o.total + (o.del ? " (incl. delivery " + o.fee + ")" : ""), "Name: " + o.name,
+          o.del ? "Delivery: Oran city, " + o.addr : "Point of sale: " + o.point,
+          "Payment: " + (o.del ? "cash on delivery" : "cash at pickup")];
+        if (o.notes) l.push("Notes: " + o.notes);
+        return l.join("\n");
+      }
+    },
+    ar: {
+      howLbl: "استلام أو توصيل", howPick: "استلام", free: "مجاني · 5 نقاط في وهران", howDel: "توصيل", delSub: "وهران المدينة · 400 دج",
+      addrLbl: "عنوان التوصيل (وهران المدينة)", addrPh: "الحي، الشارع، معلم قريب…", addrErr: "أدخل عنوانك لنتمكن من التوصيل.",
+      cash: "الدفع نقدًا عند الاستلام", cashDel: "الدفع نقدًا عند التوصيل", feeLbl: "توصيل",
+      orderText: "املأ، اضغط، ويصل طلبك عبر واتساب.",
+      a3: "نقدًا: عند الاستلام، أو لعامل التوصيل إذا اخترت التوصيل.",
+      msg: function (o) {
+        var l = ["السلام عليكم! أريد طلب BEAST Ear Hooks.", "",
+          "عدد الأكياس: " + o.qty,
+          "المجموع: " + o.total + (o.del ? " (منها التوصيل " + o.fee + ")" : ""), "الاسم: " + o.name,
+          o.del ? "التوصيل: وهران المدينة، " + o.addr : "نقطة البيع: " + o.point,
+          "الدفع: " + (o.del ? "نقدًا عند التوصيل" : "نقدًا عند الاستلام")];
+        if (o.notes) l.push("ملاحظات: " + o.notes);
+        return l.join("\n");
+      }
+    }
+  };
+  X.fr.videoEyebrow = "En vidéo"; X.fr.videoTitle = "Testés en vrai"; X.fr.videoText = "Burpees, tractions, boxe, équilibre sur les mains. Les AirPods ne bougent pas.";
+  X.en.videoEyebrow = "Watch"; X.en.videoTitle = "Tested for real"; X.en.videoText = "Burpees, pull-ups, boxing, handstands. The AirPods don't move.";
+  X.ar.videoEyebrow = "فيديو"; X.ar.videoTitle = "مجرّبة فعلًا"; X.ar.videoText = "بيربي، عقلة، ملاكمة، وقوف على اليدين. السماعات لا تتحرك.";
+  X.fr.nearBtn = "Trouver le point le plus proche de moi"; X.fr.nearWait = "Recherche de ta position…"; X.fr.nearErr = "Localisation indisponible. Choisis le point toi-même."; X.fr.nearDenied = "Localisation bloquée. Active-la pour ce site (iPhone : Réglages › Confidentialité › Service de localisation › Sites Safari), ou choisis le point toi-même."; X.fr.nearApp = "Ouvre ce lien dans Safari ou Chrome pour utiliser ta position, ou choisis le point toi-même.";
+  X.fr.nearDone = function (name, km) { return "Le plus proche : " + name + " (" + km + "). Sélectionné pour toi."; };
+  X.en.nearBtn = "Find the point closest to me"; X.en.nearWait = "Finding your location…"; X.en.nearErr = "Location unavailable. Choose a point yourself."; X.en.nearDenied = "Location is blocked. Allow it for this site (iPhone: Settings › Privacy › Location Services › Safari Websites), or choose a point yourself."; X.en.nearApp = "Open this link in Safari or Chrome to use your location, or choose a point yourself.";
+  X.en.nearDone = function (name, km) { return "Closest: " + name + " (" + km + "). Selected for you."; };
+  X.ar.nearBtn = "اعثر على أقرب نقطة بيع لي"; X.ar.nearWait = "جارٍ تحديد موقعك…"; X.ar.nearErr = "تعذّر تحديد الموقع. اختر النقطة بنفسك."; X.ar.nearDenied = "الموقع محظور. فعّله لهذا الموقع (آيفون: الإعدادات › الخصوصية › خدمات الموقع › مواقع سفاري)، أو اختر النقطة بنفسك."; X.ar.nearApp = "افتح الرابط في سفاري أو كروم لاستعمال موقعك، أو اختر النقطة بنفسك.";
+  X.ar.nearDone = function (name, km) { return "الأقرب: " + name + " (" + km + "). تم اختيارها لك."; };
+  Object.keys(X).forEach(function (k) { Object.assign(T[k], X[k]); });
+
+  // points de vente [lat, lng], same order as the list: Hai Sabah, St-Hubert, AADL Misserghin, Belgaid, Boulevard des Lions (only Misserghin exact; others approx.)
+  var COORDS = [[35.7150, -0.5560], [35.6870, -0.6450], [35.6404482, -0.7005728], [35.7350, -0.5350], [35.7000, -0.6200]];
+  function kmBetween(a, b) {
+    var r = Math.PI / 180, dLa = (b[0] - a[0]) * r, dLo = (b[1] - a[1]) * r;
+    var h = Math.pow(Math.sin(dLa / 2), 2) + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.pow(Math.sin(dLo / 2), 2);
+    return 2 * 6371 * Math.asin(Math.sqrt(h));
+  }
+  function kmTxt(d) { return (d < 10 ? d.toFixed(1).replace(".", ",") : String(Math.round(d))) + (window.__lang && window.__lang() === "ar" ? " كم" : " km"); }
+  window.__near = function () {
+    var g = function (id) { return document.getElementById(id); }, msg = g("nearMsg");
+    msg.hidden = false; msg.textContent = T[window.__lang ? window.__lang() : "fr"].nearWait;
+    if (!navigator.geolocation) { msg.textContent = T[window.__lang()].nearErr; return; }
+    navigator.geolocation.getCurrentPosition(function (pos) {
+      var L = T[window.__lang()], me = [pos.coords.latitude, pos.coords.longitude];
+      var ds = COORDS.map(function (c) { return kmBetween(me, c); }), best = 0;
+      ds.forEach(function (d, i) { var k = g("km" + i); if (k) k.textContent = "· " + kmTxt(d); if (d < ds[best]) best = i; });
+      var radio = g("p" + (best + 1)); radio.checked = true; radio.dispatchEvent(new Event("change", { bubbles: true }));
+      msg.textContent = L.nearDone(L["p" + (best + 1)] || "", kmTxt(ds[best]));
+    }, function (e) {
+      var L = T[window.__lang()], ua = navigator.userAgent || "", inApp = /Instagram|FBAN|FBAV|WhatsApp|TikTok|musical_ly|Snapchat/i.test(ua);
+      msg.textContent = inApp ? L.nearApp : (e && e.code === 1 ? L.nearDenied : L.nearErr);
+    }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 600000 });
+  };
+
+  var lang = "fr", qty = 1;
+  window.__lang = function () { return lang; };
+  try { var saved = localStorage.getItem("beast-lang"); if (saved === "ar" || saved === "fr" || saved === "en") lang = saved; } catch (e) {}
+  var $ = function (id) { return document.getElementById(id); };
+  var nameI = $("name"), notesI = $("notes"), waBtn = $("waBtn");
+
+  function pointIdx() { var c = document.querySelector('input[name="point"]:checked'); return c ? +c.value : -1; }
+
+  function applyLang() {
+    var t = T[lang];
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    document.querySelectorAll("[data-t]").forEach(function (el) { var k = el.getAttribute("data-t"); if (typeof t[k] === "string") el.textContent = t[k]; });
+    document.querySelectorAll("[data-th]").forEach(function (el) { el.innerHTML = t[el.getAttribute("data-th")]; });
+    document.querySelectorAll("[data-tp]").forEach(function (el) { el.placeholder = t[el.getAttribute("data-tp")]; });
+    document.querySelectorAll("[data-price]").forEach(function (el) { el.textContent = t.cur(PRICE); });
+    $("lang-fr").setAttribute("aria-pressed", lang === "fr");
+    $("lang-ar").setAttribute("aria-pressed", lang === "ar");
+    $("lang-en").setAttribute("aria-pressed", lang === "en");
+    try { localStorage.setItem("beast-lang", lang); } catch (e) {}
+    update();
+  }
+
+  function isDel() { return $("howDel").checked; }
+
+  function update() {
+    var t = T[lang], i = pointIdx(), del = isDel();
+    var sum = qty * PRICE + (del ? FEE : 0);
+    $("qtyOut").textContent = qty;
+    $("total").textContent = t.cur(sum);
+    $("breakdown").hidden = !del;
+    $("breakdown").textContent = t.cur(qty * PRICE) + " + " + t.feeLbl + " " + t.cur(FEE);
+    $("cashTxt").textContent = del ? t.cashDel : t.cash;
+    $("addrField").hidden = !del;
+    $("points").parentElement.hidden = del;
+    $("minus").disabled = qty <= MIN;
+    $("plus").disabled = qty >= MAX;
+    var text = t.msg({ qty: qty, total: t.cur(sum), fee: t.cur(FEE), del: del, name: nameI.value.trim() || "-",
+      point: i >= 0 ? POINTS[lang][i] : "-", addr: $("addr").value.trim() || "-", notes: notesI.value.trim() });
+    waBtn.href = "https://wa.me/" + NUMBER + "?text=" + encodeURIComponent(text);
+  }
+
+  function valid() {
+    var del = isDel(), addrI = $("addr");
+    var nOk = nameI.value.trim().length > 0;
+    var pOk = del || pointIdx() >= 0;
+    var aOk = !del || addrI.value.trim().length > 0;
+    nameI.classList.toggle("invalid", !nOk); $("nameErr").hidden = nOk;
+    $("pointErr").hidden = pOk;
+    document.querySelectorAll(".point").forEach(function (p) { p.classList.toggle("invalid", !pOk); });
+    addrI.classList.toggle("invalid", !aOk); $("addrErr").hidden = aOk;
+    if (!nOk) nameI.focus(); else if (!pOk) $("p1").focus(); else if (!aOk) addrI.focus();
+    return nOk && pOk && aOk;
+  }
+
+  $("nearBtn").addEventListener("click", window.__near);
+  $("lang-fr").addEventListener("click", function () { lang = "fr"; applyLang(); });
+  $("lang-ar").addEventListener("click", function () { lang = "ar"; applyLang(); });
+  $("lang-en").addEventListener("click", function () { lang = "en"; applyLang(); });
+  $("minus").addEventListener("click", function () { if (qty > MIN) { qty--; update(); } });
+  $("plus").addEventListener("click", function () { if (qty < MAX) { qty++; update(); } });
+  ["input", "change"].forEach(function (ev) { $("orderForm").addEventListener(ev, function () {
+    if (pointIdx() >= 0) { $("pointErr").hidden = true; document.querySelectorAll(".point").forEach(function (p) { p.classList.remove("invalid"); }); }
+    update(); }); });
+  $("orderForm").addEventListener("submit", function (e) { e.preventDefault(); });
+  document.querySelectorAll(".maps").forEach(function (a) { a.addEventListener("click", function (e) { e.stopPropagation(); }); });
+
+  waBtn.addEventListener("click", function (e) {
+    update();
+    if (!valid()) { e.preventDefault(); return; }
+    $("waNote").hidden = false;
+  });
+
+  if ($("copyBtn")) $("copyBtn").addEventListener("click", function () {
+    var btn = this, txt = $("num").textContent.replace(/\s/g, "");
+    function done() { btn.textContent = T[lang].copied; setTimeout(function () { btn.textContent = T[lang].copy; }, 1600); }
+    function fallback() { var r = document.createRange(); r.selectNodeContents($("num")); var s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = T[lang].selected; }
+    try { navigator.clipboard.writeText(txt).then(done, fallback); } catch (err) { fallback(); }
+  });
+
+  applyLang();
+})();
+</script>
+</body>
+</html>
