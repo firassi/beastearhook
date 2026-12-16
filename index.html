@@ -7,9 +7,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&family=Cairo:wght@400;600;800;900&display=swap">
-<meta name="description" content="BEAST Ear Hooks : tes AirPods ne tombent plus. 500 DA, 5 points de vente à Oran, commande sur WhatsApp.">
+<meta name="description" content="BEAST Ear Hooks : tes AirPods ne tombent plus. 1000 DA, Boulevard des Lions, Oran, commande sur WhatsApp.">
 <meta property="og:title" content="BEAST Ear Hooks">
-<meta property="og:description" content="Tes AirPods ne tombent plus. 500 DA · Oran · Commande sur WhatsApp.">
+<meta property="og:description" content="Tes AirPods ne tombent plus. 1000 DA · Oran · Commande sur WhatsApp.">
 <meta property="og:image" content="product-photo.webp">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>html, body { margin: 0; } img { max-width: 100%; } [hidden] { display: none !important; }</style>
@@ -203,7 +203,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
         <h1 data-th="h1">Tes AirPods restent en place. <em>À chaque mouvement.</em></h1>
         <p class="lede" data-t="lede">Clipse le crochet sur tes AirPods, passe-le derrière l'oreille. Ils ne tombent plus.</p>
         <div class="price-row">
-          <div class="price"><strong data-price>500 DA</strong><small data-t="per">1 paire · tous les AirPods</small></div>
+          <div class="price"><strong data-price>1000 DA</strong><small data-t="per">1 paire · tous les AirPods</small></div>
           <a class="btn btn-gold" href="#order" data-t="heroBtn">Commander sur WhatsApp</a>
         </div>
       </div>
@@ -271,7 +271,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
         <div class="field">
           <span class="lbl" data-t="howLbl">Retrait ou livraison</span>
           <div class="seg" role="radiogroup">
-            <label class="seg-opt" for="howPick"><input type="radio" name="how" id="howPick" value="pickup" checked><b data-t="howPick">Retrait</b><small data-t="free">Gratuit · 5 points à Oran</small></label>
+            <label class="seg-opt" for="howPick"><input type="radio" name="how" id="howPick" value="pickup" checked><b data-t="howPick">Retrait</b><small data-t="free">Gratuit · Boulevard des Lions</small></label>
             <label class="seg-opt" for="howDel"><input type="radio" name="how" id="howDel" value="delivery"><b data-t="howDel">Livraison</b><small data-t="delSub">Oran ville · 400 DA</small></label>
           </div>
         </div>
@@ -283,28 +283,29 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
         </div>
 
         <div class="field">
-          <span class="lbl" id="pointsLbl" data-t="pointLbl">Point de vente le plus proche</span>
-          <button type="button" class="near" id="nearBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-t="nearBtn">Trouver le point le plus proche de moi</span></button>
+          <span class="lbl" id="pointsLbl" data-t="pointLbl">Point de vente</span>
+          <button type="button" class="near" id="nearBtn" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-t="nearBtn">Trouver le point le plus proche de moi</span></button>
           <p class="near-msg" id="nearMsg" aria-live="polite" hidden></p>
           <div class="points" id="points" role="radiogroup" aria-labelledby="pointsLbl">
-            <label class="point" for="p1">
+            <!-- Hidden for now (one point only). To restore a point: remove "hidden" from its label. -->
+            <label class="point" for="p1" hidden>
               <span class="name"><input type="radio" name="point" id="p1" value="0"><span class="dot"></span><span><b data-t="p1">Hai Sabah</b><small data-t="oran">Oran</small> <small class="km" id="km0"></small></span></span>
               <a class="maps" href="https://maps.app.goo.gl/2PhFnTG8wtC7P76fA" target="_blank" rel="noopener" data-t="maps">Voir sur Maps</a>
             </label>
-            <label class="point" for="p2">
+            <label class="point" for="p2" hidden>
               <span class="name"><input type="radio" name="point" id="p2" value="1"><span class="dot"></span><span><b data-t="p2">St-Hubert</b><small data-t="oran">Oran</small> <small class="km" id="km1"></small></span></span>
               <a class="maps" href="https://maps.app.goo.gl/Fq6Bx3DoqQJt2mzQ9" target="_blank" rel="noopener" data-t="maps">Voir sur Maps</a>
             </label>
-            <label class="point" for="p3">
+            <label class="point" for="p3" hidden>
               <span class="name"><input type="radio" name="point" id="p3" value="2"><span class="dot"></span><span><b data-t="p3">AADL Misserghin</b><small data-t="oran">Oran</small> <small class="km" id="km2"></small></span></span>
               <a class="maps" href="https://maps.app.goo.gl/NqjT3q3VSMztWrti8" target="_blank" rel="noopener" data-t="maps">Voir sur Maps</a>
             </label>
-            <label class="point" for="p4">
+            <label class="point" for="p4" hidden>
               <span class="name"><input type="radio" name="point" id="p4" value="3"><span class="dot"></span><span><b data-t="p4">Belgaid</b><small data-t="oran">Oran</small> <small class="km" id="km3"></small></span></span>
               <a class="maps" href="https://maps.app.goo.gl/GMiDFmx4rNwsHKNX8" target="_blank" rel="noopener" data-t="maps">Voir sur Maps</a>
             </label>
             <label class="point" for="p5">
-              <span class="name"><input type="radio" name="point" id="p5" value="4"><span class="dot"></span><span><b data-t="p5">Boulevard des Lions</b><small data-t="oran">Oran</small> <small class="km" id="km4"></small></span></span>
+              <span class="name"><input type="radio" name="point" id="p5" value="4" checked><span class="dot"></span><span><b data-t="p5">Boulevard des Lions</b><small data-t="oran">Oran</small> <small class="km" id="km4"></small></span></span>
               <a class="maps" href="https://maps.app.goo.gl/3xB5eV1AB3uz9sFq9" target="_blank" rel="noopener" data-t="maps">Voir sur Maps</a>
             </label>
           </div>
@@ -316,7 +317,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
           <textarea id="notes" name="notes" data-tp="notesPh" placeholder="Ton modèle d'AirPods, le meilleur moment pour te joindre…"></textarea>
         </div>
 
-        <div class="total"><span data-t="totalLbl">Total</span><strong id="total">500 DA</strong></div>
+        <div class="total"><span data-t="totalLbl">Total</span><strong id="total">1000 DA</strong></div>
         <div class="breakdown" id="breakdown" hidden></div>
         <div class="cash">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
@@ -345,7 +346,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
 <script>
 (function () {
   var NUMBER = "971582134128";            // international format, digits only
-  var PRICE = 500, MIN = 1, MAX = 20;
+  var PRICE = 1000, MIN = 1, MAX = 20;
   var POINTS = {
     fr: ["Hai Sabah, Oran", "St-Hubert, Oran", "AADL Misserghin, Oran", "Belgaid, Oran", "Boulevard des Lions, Oran"],
     ar: ["حي الصباح، وهران", "سانت أوبير، وهران", "عدل مسرغين، وهران", "بلقايد، وهران", "بولفار الأسود، وهران"],
@@ -368,7 +369,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
       orderText: "Remplis tes infos, choisis le point de retrait le plus proche et appuie sur le bouton. WhatsApp s'ouvre avec ta commande déjà écrite. Envoie-la et on fixe l'heure du retrait avec toi.",
       nameLbl: "Ton nom", namePh: "ex. Mohamed", nameErr: "Entre ton nom pour qu'on sache qui commande.",
       qtyLbl: "Sachets", qtyOpt: "(1 paire chacun)",
-      pointLbl: "Point de vente le plus proche", pointErr: "Choisis le point de vente le plus proche de chez toi.",
+      pointLbl: "Point de vente", pointErr: "Choisis le point de vente le plus proche de chez toi.",
       p1: "Hai Sabah", p2: "St-Hubert", p3: "AADL Misserghin", p4: "Belgaid", p5: "Boulevard des Lions", oran: "Oran", maps: "Voir sur Maps",
       notesLbl: "Remarques", optional: "(facultatif)", notesPh: "Ton modèle d'AirPods, le meilleur moment pour te joindre…",
       totalLbl: "Total", cash: "Paiement en espèces au moment du retrait",
@@ -406,8 +407,8 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
       orderText: "Fill in your details, choose the closest pickup point and tap the button. WhatsApp opens with your order written out. Send it and we'll agree a pickup time with you.",
       nameLbl: "Your name", namePh: "e.g. Mohamed", nameErr: "Enter your name so we know who's ordering.",
       qtyLbl: "Pouches", qtyOpt: "(1 pair each)",
-      pointLbl: "Closest point of sale", pointErr: "Choose the point of sale closest to you.",
-      p1: "Hai Sabah", p2: "St-Hubert", p3: "AADL Misserghin", p4: "Belgaid", p5: "Lions Boulevard", oran: "Oran", maps: "View on Maps",
+      pointLbl: "Point of sale", pointErr: "Choose the point of sale closest to you.",
+      p1: "Hai Sabah", p2: "St-Hubert", p3: "AADL Misserghin", p4: "Belgaid", p5: "Boulevard des Lions", oran: "Oran", maps: "View on Maps",
       notesLbl: "Notes", optional: "(optional)", notesPh: "Your AirPods model, best time to reach you…",
       totalLbl: "Total", cash: "Pay in cash at pickup",
       waBtn: "Send order on WhatsApp", waNote: "If WhatsApp didn't open, tap the button again.",
@@ -444,7 +445,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
       orderText: "املأ معلوماتك، اختر أقرب نقطة استلام واضغط على الزر. يفتح واتساب ورسالة طلبك جاهزة. أرسلها ونتفق معك على وقت الاستلام.",
       nameLbl: "اسمك", namePh: "مثال: محمد", nameErr: "أدخل اسمك لنعرف من صاحب الطلب.",
       qtyLbl: "عدد الأكياس", qtyOpt: "(زوج في كل كيس)",
-      pointLbl: "أقرب نقطة بيع", pointErr: "اختر أقرب نقطة بيع إليك.",
+      pointLbl: "نقطة البيع", pointErr: "اختر أقرب نقطة بيع إليك.",
       p1: "حي الصباح", p2: "سانت أوبير", p3: "عدل مسرغين", p4: "بلقايد", p5: "بولفار الأسود", oran: "وهران", maps: "على الخريطة",
       notesLbl: "ملاحظات", optional: "(اختياري)", notesPh: "نوع سماعاتك، الوقت المناسب للتواصل معك…",
       totalLbl: "المجموع", cash: "الدفع نقدًا عند الاستلام",
@@ -470,7 +471,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
   var FEE = 400;
   var X = {
     fr: {
-      howLbl: "Retrait ou livraison", howPick: "Retrait", free: "Gratuit · 5 points à Oran", howDel: "Livraison", delSub: "Oran ville · 400 DA",
+      howLbl: "Retrait ou livraison", howPick: "Retrait", free: "Gratuit · Boulevard des Lions", howDel: "Livraison", delSub: "Oran ville · 400 DA",
       addrLbl: "Adresse de livraison (Oran ville)", addrPh: "Quartier, rue, point de repère…", addrErr: "Entre ton adresse pour qu'on puisse te livrer.",
       cash: "Paiement en espèces au moment du retrait", cashDel: "Paiement en espèces à la livraison", feeLbl: "livraison",
       orderText: "Remplis, appuie, et ta commande part sur WhatsApp.",
@@ -486,7 +487,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
       }
     },
     en: {
-      howLbl: "Pickup or delivery", howPick: "Pickup", free: "Free · 5 points in Oran", howDel: "Delivery", delSub: "Oran city · 400 DA",
+      howLbl: "Pickup or delivery", howPick: "Pickup", free: "Free · Boulevard des Lions", howDel: "Delivery", delSub: "Oran city · 400 DA",
       addrLbl: "Delivery address (Oran city)", addrPh: "Neighbourhood, street, landmark…", addrErr: "Enter your address so we can deliver.",
       cash: "Pay in cash at pickup", cashDel: "Pay in cash on delivery", feeLbl: "delivery",
       orderText: "Fill it in, tap, and your order goes to WhatsApp.",
@@ -502,7 +503,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
       }
     },
     ar: {
-      howLbl: "استلام أو توصيل", howPick: "استلام", free: "مجاني · 5 نقاط في وهران", howDel: "توصيل", delSub: "وهران المدينة · 400 دج",
+      howLbl: "استلام أو توصيل", howPick: "استلام", free: "مجاني · بولفار الأسود", howDel: "توصيل", delSub: "وهران المدينة · 400 دج",
       addrLbl: "عنوان التوصيل (وهران المدينة)", addrPh: "الحي، الشارع، معلم قريب…", addrErr: "أدخل عنوانك لنتمكن من التوصيل.",
       cash: "الدفع نقدًا عند الاستلام", cashDel: "الدفع نقدًا عند التوصيل", feeLbl: "توصيل",
       orderText: "املأ، اضغط، ويصل طلبك عبر واتساب.",
