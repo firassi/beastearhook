@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&family=Cairo:wght@400;600;800;900&display=swap">
-<meta name="description" content="BEAST Ear Hooks : tes AirPods ne tombent plus. 1000 DA, Boulevard des Lions, Oran, commande sur WhatsApp.">
+<meta name="description" content="BEAST Ear Hooks : tes AirPods ne tombent plus. 1000 DA, 2 points de vente à Oran, commande sur WhatsApp.">
 <meta property="og:title" content="BEAST Ear Hooks">
 <meta property="og:description" content="Tes AirPods ne tombent plus. 1000 DA · Oran · Commande sur WhatsApp.">
 <meta property="og:image" content="product-photo.webp">
@@ -271,7 +271,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
         <div class="field">
           <span class="lbl" data-t="howLbl">Retrait ou livraison</span>
           <div class="seg" role="radiogroup">
-            <label class="seg-opt" for="howPick"><input type="radio" name="how" id="howPick" value="pickup" checked><b data-t="howPick">Retrait</b><small data-t="free">Gratuit · Boulevard des Lions</small></label>
+            <label class="seg-opt" for="howPick"><input type="radio" name="how" id="howPick" value="pickup" checked><b data-t="howPick">Retrait</b><small data-t="free">Gratuit · 2 points à Oran</small></label>
             <label class="seg-opt" for="howDel"><input type="radio" name="how" id="howDel" value="delivery"><b data-t="howDel">Livraison</b><small data-t="delSub">Oran ville · 400 DA</small></label>
           </div>
         </div>
@@ -305,8 +305,12 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
               <a class="maps" href="https://maps.app.goo.gl/GMiDFmx4rNwsHKNX8" target="_blank" rel="noopener" data-t="maps">Voir sur Maps</a>
             </label>
             <label class="point" for="p5">
-              <span class="name"><input type="radio" name="point" id="p5" value="4" checked><span class="dot"></span><span><b data-t="p5">Boulevard des Lions</b><small data-t="oran">Oran</small> <small class="km" id="km4"></small></span></span>
+              <span class="name"><input type="radio" name="point" id="p5" value="4"><span class="dot"></span><span><b data-t="p5">Boulevard des Lions</b><small data-t="oran">Oran</small> <small class="km" id="km4"></small></span></span>
               <a class="maps" href="https://maps.app.goo.gl/3xB5eV1AB3uz9sFq9" target="_blank" rel="noopener" data-t="maps">Voir sur Maps</a>
+            </label>
+            <label class="point" for="p6">
+              <span class="name"><input type="radio" name="point" id="p6" value="5"><span class="dot"></span><span><b data-t="p6">Fox Gym</b><small data-t="oran">Oran</small> <small class="km" id="km5"></small></span></span>
+              <a class="maps" href="https://maps.app.goo.gl/pGqkQujqMcPj3c5H9" target="_blank" rel="noopener" data-t="maps">Voir sur Maps</a>
             </label>
           </div>
           <div class="err" id="pointErr" data-t="pointErr" hidden>Choisis le point de vente le plus proche de chez toi.</div>
@@ -348,9 +352,9 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
   var NUMBER = "971582134128";            // international format, digits only
   var PRICE = 1000, MIN = 1, MAX = 20;
   var POINTS = {
-    fr: ["Hai Sabah, Oran", "St-Hubert, Oran", "AADL Misserghin, Oran", "Belgaid, Oran", "Boulevard des Lions, Oran"],
-    ar: ["حي الصباح، وهران", "سانت أوبير، وهران", "عدل مسرغين، وهران", "بلقايد، وهران", "بولفار الأسود، وهران"],
-    en: ["Hai Sabah, Oran", "St-Hubert, Oran", "AADL Misserghin, Oran", "Belgaid, Oran", "Boulevard des Lions, Oran"]
+    fr: ["Hai Sabah, Oran", "St-Hubert, Oran", "AADL Misserghin, Oran", "Belgaid, Oran", "Boulevard des Lions, Oran", "Fox Gym, Oran"],
+    ar: ["حي الصباح، وهران", "سانت أوبير، وهران", "عدل مسرغين، وهران", "بلقايد، وهران", "بولفار الأسود، وهران", "فوكس جيم، وهران"],
+    en: ["Hai Sabah, Oran", "St-Hubert, Oran", "AADL Misserghin, Oran", "Belgaid, Oran", "Boulevard des Lions, Oran", "Fox Gym, Oran"]
   };
   var T = {
     fr: {
@@ -370,7 +374,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
       nameLbl: "Ton nom", namePh: "ex. Mohamed", nameErr: "Entre ton nom pour qu'on sache qui commande.",
       qtyLbl: "Sachets", qtyOpt: "(1 paire chacun)",
       pointLbl: "Point de vente", pointErr: "Choisis le point de vente le plus proche de chez toi.",
-      p1: "Hai Sabah", p2: "St-Hubert", p3: "AADL Misserghin", p4: "Belgaid", p5: "Boulevard des Lions", oran: "Oran", maps: "Voir sur Maps",
+      p1: "Hai Sabah", p2: "St-Hubert", p3: "AADL Misserghin", p4: "Belgaid", p5: "Boulevard des Lions", p6: "Fox Gym", oran: "Oran", maps: "Voir sur Maps",
       notesLbl: "Remarques", optional: "(facultatif)", notesPh: "Ton modèle d'AirPods, le meilleur moment pour te joindre…",
       totalLbl: "Total", cash: "Paiement en espèces au moment du retrait",
       waBtn: "Envoyer la commande sur WhatsApp", waNote: "Si WhatsApp ne s'est pas ouvert, appuie à nouveau sur le bouton.",
@@ -408,7 +412,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
       nameLbl: "Your name", namePh: "e.g. Mohamed", nameErr: "Enter your name so we know who's ordering.",
       qtyLbl: "Pouches", qtyOpt: "(1 pair each)",
       pointLbl: "Point of sale", pointErr: "Choose the point of sale closest to you.",
-      p1: "Hai Sabah", p2: "St-Hubert", p3: "AADL Misserghin", p4: "Belgaid", p5: "Boulevard des Lions", oran: "Oran", maps: "View on Maps",
+      p1: "Hai Sabah", p2: "St-Hubert", p3: "AADL Misserghin", p4: "Belgaid", p5: "Boulevard des Lions", p6: "Fox Gym", oran: "Oran", maps: "View on Maps",
       notesLbl: "Notes", optional: "(optional)", notesPh: "Your AirPods model, best time to reach you…",
       totalLbl: "Total", cash: "Pay in cash at pickup",
       waBtn: "Send order on WhatsApp", waNote: "If WhatsApp didn't open, tap the button again.",
@@ -446,7 +450,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
       nameLbl: "اسمك", namePh: "مثال: محمد", nameErr: "أدخل اسمك لنعرف من صاحب الطلب.",
       qtyLbl: "عدد الأكياس", qtyOpt: "(زوج في كل كيس)",
       pointLbl: "نقطة البيع", pointErr: "اختر أقرب نقطة بيع إليك.",
-      p1: "حي الصباح", p2: "سانت أوبير", p3: "عدل مسرغين", p4: "بلقايد", p5: "بولفار الأسود", oran: "وهران", maps: "على الخريطة",
+      p1: "حي الصباح", p2: "سانت أوبير", p3: "عدل مسرغين", p4: "بلقايد", p5: "بولفار الأسود", p6: "فوكس جيم", oran: "وهران", maps: "على الخريطة",
       notesLbl: "ملاحظات", optional: "(اختياري)", notesPh: "نوع سماعاتك، الوقت المناسب للتواصل معك…",
       totalLbl: "المجموع", cash: "الدفع نقدًا عند الاستلام",
       waBtn: "أرسل الطلب عبر واتساب", waNote: "إذا لم يُفتح واتساب، اضغط على الزر مرة أخرى.",
@@ -471,7 +475,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
   var FEE = 400;
   var X = {
     fr: {
-      howLbl: "Retrait ou livraison", howPick: "Retrait", free: "Gratuit · Boulevard des Lions", howDel: "Livraison", delSub: "Oran ville · 400 DA",
+      howLbl: "Retrait ou livraison", howPick: "Retrait", free: "Gratuit · 2 points à Oran", howDel: "Livraison", delSub: "Oran ville · 400 DA",
       addrLbl: "Adresse de livraison (Oran ville)", addrPh: "Quartier, rue, point de repère…", addrErr: "Entre ton adresse pour qu'on puisse te livrer.",
       cash: "Paiement en espèces au moment du retrait", cashDel: "Paiement en espèces à la livraison", feeLbl: "livraison",
       orderText: "Remplis, appuie, et ta commande part sur WhatsApp.",
@@ -487,7 +491,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
       }
     },
     en: {
-      howLbl: "Pickup or delivery", howPick: "Pickup", free: "Free · Boulevard des Lions", howDel: "Delivery", delSub: "Oran city · 400 DA",
+      howLbl: "Pickup or delivery", howPick: "Pickup", free: "Free · 2 points in Oran", howDel: "Delivery", delSub: "Oran city · 400 DA",
       addrLbl: "Delivery address (Oran city)", addrPh: "Neighbourhood, street, landmark…", addrErr: "Enter your address so we can deliver.",
       cash: "Pay in cash at pickup", cashDel: "Pay in cash on delivery", feeLbl: "delivery",
       orderText: "Fill it in, tap, and your order goes to WhatsApp.",
@@ -503,7 +507,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
       }
     },
     ar: {
-      howLbl: "استلام أو توصيل", howPick: "استلام", free: "مجاني · بولفار الأسود", howDel: "توصيل", delSub: "وهران المدينة · 400 دج",
+      howLbl: "استلام أو توصيل", howPick: "استلام", free: "مجاني · نقطتان في وهران", howDel: "توصيل", delSub: "وهران المدينة · 400 دج",
       addrLbl: "عنوان التوصيل (وهران المدينة)", addrPh: "الحي، الشارع، معلم قريب…", addrErr: "أدخل عنوانك لنتمكن من التوصيل.",
       cash: "الدفع نقدًا عند الاستلام", cashDel: "الدفع نقدًا عند التوصيل", feeLbl: "توصيل",
       orderText: "املأ، اضغط، ويصل طلبك عبر واتساب.",
@@ -531,7 +535,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
   Object.keys(X).forEach(function (k) { Object.assign(T[k], X[k]); });
 
   // points de vente [lat, lng], same order as the list: Hai Sabah, St-Hubert, AADL Misserghin, Belgaid, Boulevard des Lions (only Misserghin exact; others approx.)
-  var COORDS = [[35.7150, -0.5560], [35.6870, -0.6450], [35.6404482, -0.7005728], [35.7350, -0.5350], [35.7000, -0.6200]];
+  var COORDS = [[35.7150, -0.5560], [35.6870, -0.6450], [35.6404482, -0.7005728], [35.7350, -0.5350], [35.7000, -0.6200], [35.6970, -0.6337]];
   function kmBetween(a, b) {
     var r = Math.PI / 180, dLa = (b[0] - a[0]) * r, dLo = (b[1] - a[1]) * r;
     var h = Math.pow(Math.sin(dLa / 2), 2) + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.pow(Math.sin(dLo / 2), 2);
