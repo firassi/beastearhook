@@ -276,6 +276,11 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
           </div>
         </div>
 
+        <div class="field" id="phoneField" hidden>
+          <label class="lbl" for="phone" data-t="phoneLbl">Ton numéro de téléphone (pour le livreur)</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" data-tp="phonePh" placeholder="05 / 06 / 07 …">
+          <div class="err" id="phoneErr" data-t="phoneErr" hidden>Entre un numéro algérien valide (05, 06 ou 07 + 8 chiffres).</div>
+        </div>
         <div class="field" id="addrField" hidden>
           <label class="lbl" for="addr" data-t="addrLbl">Adresse de livraison (Oran ville)</label>
           <input id="addr" name="addr" autocomplete="street-address" data-tp="addrPh" placeholder="Quartier, rue, point de repère…">
@@ -477,6 +482,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
     fr: {
       howLbl: "Retrait ou livraison", howPick: "Retrait", free: "Gratuit · 2 points à Oran", howDel: "Livraison", delSub: "Oran ville · 400 DA",
       addrLbl: "Adresse de livraison (Oran ville)", addrPh: "Quartier, rue, point de repère…", addrErr: "Entre ton adresse pour qu'on puisse te livrer.",
+      phoneLbl: "Ton numéro de téléphone (pour le livreur)", phonePh: "05 / 06 / 07 …", phoneErr: "Entre un numéro algérien valide (05, 06 ou 07 + 8 chiffres).",
       cash: "Paiement en espèces au moment du retrait", cashDel: "Paiement en espèces à la livraison", feeLbl: "livraison",
       orderText: "Remplis, appuie, et ta commande part sur WhatsApp.",
       a3: "En espèces : au retrait, ou au livreur si tu choisis la livraison.",
@@ -484,7 +490,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
         var l = ["Salam ! Je voudrais commander des BEAST Ear Hooks.", "",
           "Sachets : " + o.qty + " (" + o.qty + (o.qty > 1 ? " paires)" : " paire)"),
           "Total : " + o.total + (o.del ? " (dont livraison " + o.fee + ")" : ""), "Nom : " + o.name,
-          o.del ? "Livraison : Oran ville, " + o.addr : "Point de vente : " + o.point,
+          o.del ? "Téléphone : " + o.phone + "\nLivraison : Oran ville, " + o.addr : "Point de vente : " + o.point,
           "Paiement : " + (o.del ? "espèces à la livraison" : "espèces au retrait")];
         if (o.notes) l.push("Remarques : " + o.notes);
         return l.join("\n");
@@ -493,6 +499,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
     en: {
       howLbl: "Pickup or delivery", howPick: "Pickup", free: "Free · 2 points in Oran", howDel: "Delivery", delSub: "Oran city · 400 DA",
       addrLbl: "Delivery address (Oran city)", addrPh: "Neighbourhood, street, landmark…", addrErr: "Enter your address so we can deliver.",
+      phoneLbl: "Your phone number (for the courier)", phonePh: "05 / 06 / 07 …", phoneErr: "Enter a valid Algerian number (05, 06 or 07 + 8 digits).",
       cash: "Pay in cash at pickup", cashDel: "Pay in cash on delivery", feeLbl: "delivery",
       orderText: "Fill it in, tap, and your order goes to WhatsApp.",
       a3: "In cash: at pickup, or to the courier if you choose delivery.",
@@ -500,7 +507,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
         var l = ["Hi! I'd like to order BEAST Ear Hooks.", "",
           "Pouches: " + o.qty + " (" + o.qty + (o.qty > 1 ? " pairs)" : " pair)"),
           "Total: " + o.total + (o.del ? " (incl. delivery " + o.fee + ")" : ""), "Name: " + o.name,
-          o.del ? "Delivery: Oran city, " + o.addr : "Point of sale: " + o.point,
+          o.del ? "Phone: " + o.phone + "\nDelivery: Oran city, " + o.addr : "Point of sale: " + o.point,
           "Payment: " + (o.del ? "cash on delivery" : "cash at pickup")];
         if (o.notes) l.push("Notes: " + o.notes);
         return l.join("\n");
@@ -509,6 +516,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
     ar: {
       howLbl: "استلام أو توصيل", howPick: "استلام", free: "مجاني · نقطتان في وهران", howDel: "توصيل", delSub: "وهران المدينة · 400 دج",
       addrLbl: "عنوان التوصيل (وهران المدينة)", addrPh: "الحي، الشارع، معلم قريب…", addrErr: "أدخل عنوانك لنتمكن من التوصيل.",
+      phoneLbl: "رقم هاتفك (لعامل التوصيل)", phonePh: "05 / 06 / 07 …", phoneErr: "أدخل رقمًا جزائريًا صحيحًا (05 أو 06 أو 07 + 8 أرقام).",
       cash: "الدفع نقدًا عند الاستلام", cashDel: "الدفع نقدًا عند التوصيل", feeLbl: "توصيل",
       orderText: "املأ، اضغط، ويصل طلبك عبر واتساب.",
       a3: "نقدًا: عند الاستلام، أو لعامل التوصيل إذا اخترت التوصيل.",
@@ -516,7 +524,7 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
         var l = ["السلام عليكم! أريد طلب BEAST Ear Hooks.", "",
           "عدد الأكياس: " + o.qty,
           "المجموع: " + o.total + (o.del ? " (منها التوصيل " + o.fee + ")" : ""), "الاسم: " + o.name,
-          o.del ? "التوصيل: وهران المدينة، " + o.addr : "نقطة البيع: " + o.point,
+          o.del ? "الهاتف: " + o.phone + "\nالتوصيل: وهران المدينة، " + o.addr : "نقطة البيع: " + o.point,
           "الدفع: " + (o.del ? "نقدًا عند التوصيل" : "نقدًا عند الاستلام")];
         if (o.notes) l.push("ملاحظات: " + o.notes);
         return l.join("\n");
@@ -582,6 +590,12 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
   }
 
   function isDel() { return $("howDel").checked; }
+  // Algerian mobile: 05/06/07 + 8 digits; +213 / 00213 accepted. Returns "0555 12 34 56" or "".
+  function phoneNorm(v) {
+    var d = (v || "").replace(/[^\d+]/g, "").replace(/^(\+|00)213/, "0");
+    if (/^[567]\d{8}$/.test(d)) d = "0" + d;
+    return /^0[567]\d{8}$/.test(d) ? d.slice(0, 4) + " " + d.slice(4, 6) + " " + d.slice(6, 8) + " " + d.slice(8) : "";
+  }
 
   function update() {
     var t = T[lang], i = pointIdx(), del = isDel();
@@ -592,11 +606,13 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
     $("breakdown").textContent = t.cur(qty * PRICE) + " + " + t.feeLbl + " " + t.cur(FEE);
     $("cashTxt").textContent = del ? t.cashDel : t.cash;
     $("addrField").hidden = !del;
+    $("phoneField").hidden = !del;
     $("points").parentElement.hidden = del;
     $("minus").disabled = qty <= MIN;
     $("plus").disabled = qty >= MAX;
     var text = t.msg({ qty: qty, total: t.cur(sum), fee: t.cur(FEE), del: del, name: nameI.value.trim() || "-",
-      point: i >= 0 ? POINTS[lang][i] : "-", addr: $("addr").value.trim() || "-", notes: notesI.value.trim() });
+      point: i >= 0 ? POINTS[lang][i] : "-", addr: $("addr").value.trim() || "-", notes: notesI.value.trim(),
+      phone: phoneNorm($("phone").value) || $("phone").value.trim() || "-" });
     waBtn.href = "https://wa.me/" + NUMBER + "?text=" + encodeURIComponent(text);
   }
 
@@ -605,12 +621,14 @@ footer .wrap { padding-block: 24px 32px; display: flex; justify-content: space-b
     var nOk = nameI.value.trim().length > 0;
     var pOk = del || pointIdx() >= 0;
     var aOk = !del || addrI.value.trim().length > 0;
+    var phI = $("phone"), phOk = !del || phoneNorm(phI.value) !== "";
+    phI.classList.toggle("invalid", !phOk); $("phoneErr").hidden = phOk;
     nameI.classList.toggle("invalid", !nOk); $("nameErr").hidden = nOk;
     $("pointErr").hidden = pOk;
     document.querySelectorAll(".point").forEach(function (p) { p.classList.toggle("invalid", !pOk); });
     addrI.classList.toggle("invalid", !aOk); $("addrErr").hidden = aOk;
-    if (!nOk) nameI.focus(); else if (!pOk) $("p1").focus(); else if (!aOk) addrI.focus();
-    return nOk && pOk && aOk;
+    if (!nOk) nameI.focus(); else if (!pOk) $("p1").focus(); else if (!phOk) phI.focus(); else if (!aOk) addrI.focus();
+    return nOk && pOk && phOk && aOk;
   }
 
   $("nearBtn").addEventListener("click", window.__near);
